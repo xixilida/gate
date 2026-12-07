@@ -5,7 +5,7 @@ name: VPN Gate Node Check
 #
 # on:
 #   schedule:
-#     - cron: '*/30 * * * *'
+#     - cron: '*/300 * * * *'
 
 on:
   workflow_dispatch:
